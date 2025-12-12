@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //lkpd2 no1
+
+        let nama = "arya"
+        let gaji_pokok = 5000000
+        const tunjangan = 0.2 * gaji_pokok
+        const pajak = 0.15 * (gaji_pokok + tunjangan)
+        const gaji_bersih = gaji_pokok + tunjangan - pajak
+
+        console.log (`nama karyawan: ${nama}`)
+        console.log ("tunjangannya adalah: " + tunjangan)
+        console.log (`pajaknya adalah: ${pajak}`)
+        console.log (`gaji bersihnya adalah: ${gaji_bersih}`)
+
+        // lkpd2 no 2
+
+        let jam = 1;
+        let menit = 30;
+        let detik = 40;
+        const totaldetik = (jam * 3600) + (menit * 60) + detik;
+        console.log (`total detiknya adalah: ${totaldetik}`);
+
+        // lkpd2 no 3
+        let detikk = 5440;
+        let jamm = Math.floor(detikk / 3600); // 1,5//
+        // jadi hasilnya adalah 1
+        let sisajam = detikk % 3600; // 1840//
+        let menitt = Math.floor(sisajam / 60);//30,66//
+        // jadi hasilnya adalah 30
+        let sisadetik = sisajam % 60; //40//
+        console.log (`jam nya: ${jamm}`)
+        console.log (`menit nya: ${menitt}`)
+        console.log (`detik nya: ${sisadetik}`)
+    </script>
+</body>
+</html>
